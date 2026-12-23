@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-page="guest">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,14 +7,16 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/theme.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
 </head>
 <body class="auth">
   <main class="card auth-card">
     <p class="brand">NEXORA</p>
     <p class="muted">One Place. Stay Organized.</p>
     <h1>Daftar</h1>
-    <p class="muted">Akun belum disimpan sampai Milestone 2.</p>
-    <form id="auth-form" novalidate>
+    <p class="muted">Akun tersimpan hanya di browser ini.</p>
+    <form id="auth-form" method="post" novalidate>
         <div class="field">
           <label for="name">Nama</label>
           <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
@@ -35,14 +37,12 @@
           <input id="confirm" name="confirm" type="password" autocomplete="new-password" required aria-describedby="confirm-error">
           <p class="field-error" id="confirm-error"></p>
         </div>
-      <button class="btn btn-primary" type="submit">Periksa isian</button>
+      <button class="btn btn-primary" type="submit">Daftar</button>
       <p class="notice" id="form-status" role="status"></p>
     </form>
     <p>Sudah punya akun? <a href="login.html">Masuk</a></p>
-    <p><a href="index.html">Lihat pratinjau dashboard</a></p>
     <button class="btn btn-ghost" type="button" data-theme-toggle><i data-lucide="sun-moon"></i><span>Ganti tema</span></button>
   </main>
   <script src="js/vendor/lucide.min.js"></script>
-  <script src="js/auth.js"></script>
 </body>
 </html>

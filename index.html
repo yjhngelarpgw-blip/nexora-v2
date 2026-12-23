@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-page="private">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/theme.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
 </head>
 <body class="app">
   <a class="skip" href="#main">Lewati ke konten</a>
@@ -23,7 +25,7 @@
       <a class="nav-link" href="#calendar" data-nav="calendar"><i data-lucide="calendar"></i><span>Calendar</span></a>
       <a class="nav-link" href="#finance" data-nav="finance"><i data-lucide="wallet"></i><span>Finance</span></a>
       <a class="nav-link" href="#settings" data-nav="settings"><i data-lucide="settings"></i><span>Settings</span></a>
-      <a class="nav-link" href="login.html"><i data-lucide="log-out"></i><span>Logout</span></a>
+      <button class="nav-link" type="button" id="logout-button"><i data-lucide="log-out"></i><span>Logout</span></button>
     </nav>
   </aside>
   <div class="backdrop" id="backdrop" hidden></div>
@@ -59,6 +61,7 @@
       <div class="card empty"><i data-lucide="wallet"></i><p>Pencatatan keuangan belum tersedia.</p><p class="badge">Dibuat di Milestone 7</p><a class="btn btn-primary" href="#dashboard">Kembali ke Dashboard</a></div>
     </section>
     <section data-view="settings" hidden>
+      <div class="card"><h2>Akun aktif</h2><p class="muted" id="account-info"></p></div>
       <div class="card"><h2>Tampilan</h2><p class="muted">Pilihan tema disimpan di browser ini.</p><button class="btn btn-ghost" type="button" data-theme-toggle><i data-lucide="sun-moon"></i><span>Ganti tema</span></button></div>
     </section>
   </main>
