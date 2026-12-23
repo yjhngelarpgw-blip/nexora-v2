@@ -1,0 +1,31 @@
+/* Design tokens: ubah warna dan ukuran di sini saja */
+:root {
+  color-scheme: light;
+  --navy: #0b1533;
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #526077;
+  --border: #d9dfea;
+  --primary: #1d4ed8;
+  --on-primary: #ffffff;
+  --danger: #b91c1c;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --radius: .75rem;
+  --sidebar: 15rem;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --navy: #070d22;
+  --bg: #0f172a;
+  --surface: #172036;
+  --text: #e8edf7;
+  --muted: #a5b1c8;
+  --border: #2c3854;
+  --primary: #8ab4ff;
+  --on-primary: #0b1533;
+  --danger: #fca5a5;
+}
